@@ -20,21 +20,74 @@
 
 ## What it does
 
-### Live today
+Everyone starts from one dashboard that shows where their search stands and what to do next. The pictures below are from the live product on 31 December 2026.
 
-| Area | What people can do |
-| --- | --- |
-| **Jobs** | Search and filter by country, work model, visa sponsorship and "open to Africa"; save searches and get alerts |
-| **Scholarships** | Browse funding by degree level, deadline and funding type |
-| **CV tools** | Upload a CV, build or edit one, and check it against a job the way applicant tracking systems do |
-| **Applications** | Cover letters, essays, deadlines and a tracker for every application |
-| **Interviews** | Interview preparation and salary negotiation help |
-| **Portfolio sites** | Turn a CV into a personal website on its own address |
-| **Document vault** | Keep certificates and documents, with expiry reminders |
-| **Community and messages** | Groups, live messaging and presence, with reporting and moderation |
-| **Learn** | Interactive, narrated courses in HTML and CSS, JavaScript, Python, AI engineering and Go |
-| **Partners** | Employers and institutions submit listings, which staff review first |
-| **Admin app** | Moderation, job sources, members, credits, usage, audit history and feature switches |
+![Member dashboard](screenshots/dashboard.png)
+
+### Find work abroad
+
+People search live jobs by country, work model, experience and visa sponsorship. Every listing is cleaned into one format, so a role from any source reads the same way.
+
+![Job search, with one role open beside the list](screenshots/member-jobs.png)
+
+They can also start from a place. Each country shows its live roles, and filters pick out jobs open to applicants in Africa or anywhere in the world.
+
+![Browsing jobs by country](screenshots/countries.png)
+
+### Find funding
+
+Scholarships can be filtered by degree level, by whether they are fully funded, and by whether they need a language test. Each one links to its official page.
+
+![Scholarships that are open now](screenshots/scholarships.png)
+
+### Check and tailor a CV
+
+Many employers use software to filter CVs before a person reads them. The ATS studio scores a CV, then tailors it to one job. It shows every change and leaves the original as it was.
+
+![The ATS studio, where a CV is checked and tailored](screenshots/cv-check.png)
+
+Cover letters, essays, deadlines and a tracker for every application sit alongside it.
+
+### Prepare for the interview and the offer
+
+Interview practice builds questions from the job itself and gives feedback on each answer.
+
+![Setting up interview practice for a role](screenshots/interview-prep.png)
+
+When an offer comes, the salary tool turns a target and some evidence into a script people can edit.
+
+![Planning a salary conversation](screenshots/salary.png)
+
+### Learn to code
+
+There are narrated, interactive courses in HTML and CSS, JavaScript, Python, AI engineering and Go.
+
+![Learn to code](screenshots/learn.png)
+
+Each lesson opens with a short animated story that introduces one idea.
+
+![A lesson opens with an animated story](screenshots/lesson.png)
+
+Then the idea moves into a real code editor beside the page it builds. The narration follows the code, and the learner can stop at any point, change it and run it. After that they predict what code will do, write their own, and fix the same mistake in a realistic app.
+
+![The lesson editor: JavaScript on the left, the page it builds on the right](screenshots/lesson-editor.png)
+
+### Ask people who have done it
+
+Community groups and live messaging connect people with others a step ahead of them.
+
+![The community home page](screenshots/community.png)
+
+### Stand out and stay organised
+
+A CV can become a personal website on its own address. A document vault keeps certificates ready to attach, with expiry reminders.
+
+![The document vault](screenshots/documents.png)
+
+### Behind the scenes
+
+- **Partners:** employers and institutions submit listings, which staff review first.
+- **Admin app:** moderation, job sources, members, credits, usage, audit history and feature switches.
 
 ### Built, not switched on yet
 
@@ -42,38 +95,6 @@
 - **Apply agent** that works through application forms in a cloud browser.
 - **Mobile app** (React Native).
 
-## Screenshots
-
-Taken from the live product on 31 December 2026, using a new account.
-
-| Dashboard | Job search |
-| --- | --- |
-| ![Member dashboard](screenshots/dashboard.png) | ![Job list with one job open](screenshots/member-jobs.png) |
-
-| Jobs by country | CV check |
-| --- | --- |
-| ![Jobs by country](screenshots/countries.png) | ![CV check against a job](screenshots/cv-check.png) |
-
-| Interview practice | Salary negotiation |
-| --- | --- |
-| ![Interview practice](screenshots/interview-prep.png) | ![Salary negotiation](screenshots/salary.png) |
-
-| Community | Document vault |
-| --- | --- |
-| ![Community](screenshots/community.png) | ![Document vault](screenshots/documents.png) |
-
-| Learn to code | Inside a lesson |
-| --- | --- |
-| ![Learn page](screenshots/learn.png) | ![An animated, narrated lesson](screenshots/lesson.png) |
-
-<details>
-<summary>Public pages, no account needed</summary>
-
-| Jobs | Scholarships |
-| --- | --- |
-| ![Public job search](screenshots/jobs.png) | ![Scholarships](screenshots/scholarships.png) |
-
-</details>
 ## How it is built
 
 ```mermaid
