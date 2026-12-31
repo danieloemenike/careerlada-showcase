@@ -12,7 +12,7 @@
 
 | | |
 | --- | --- |
-| **Jobs** | 88,742 live roles on 31 December 2026, from many sources, in one format |
+| **Jobs** | About 89,000 live roles on 31 December 2026, from many sources, in one format |
 | **Courses** | 5 programming courses planned at 650 lessons, 549 of them ready |
 | **Codebase** | Go API, two Next.js apps, a Python service, a browser extension and a mobile app in one repository |
 | **Tests** | More than 2,300 test files |
@@ -44,14 +44,36 @@
 
 ## Screenshots
 
+Taken from the live product on 31 December 2026, using a new account.
+
+| Dashboard | Job search |
+| --- | --- |
+| ![Member dashboard](screenshots/dashboard.png) | ![Job list with one job open](screenshots/member-jobs.png) |
+
+| Jobs by country | CV check |
+| --- | --- |
+| ![Jobs by country](screenshots/countries.png) | ![CV check against a job](screenshots/cv-check.png) |
+
+| Interview practice | Salary negotiation |
+| --- | --- |
+| ![Interview practice](screenshots/interview-prep.png) | ![Salary negotiation](screenshots/salary.png) |
+
+| Community | Document vault |
+| --- | --- |
+| ![Community](screenshots/community.png) | ![Document vault](screenshots/documents.png) |
+
+| Learn to code | Inside a lesson |
+| --- | --- |
+| ![Learn page](screenshots/learn.png) | ![An animated, narrated lesson](screenshots/lesson.png) |
+
+<details>
+<summary>Public pages, no account needed</summary>
+
 | Jobs | Scholarships |
 | --- | --- |
-| ![Job search](screenshots/jobs.png) | ![Scholarships](screenshots/scholarships.png) |
+| ![Public job search](screenshots/jobs.png) | ![Scholarships](screenshots/scholarships.png) |
 
-| Learn to code | Choosing a course |
-| --- | --- |
-| ![Learn page](screenshots/learn.png) | ![Course chooser](screenshots/lesson.png) |
-
+</details>
 ## How it is built
 
 ```mermaid
